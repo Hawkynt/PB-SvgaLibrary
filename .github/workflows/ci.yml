@@ -2,10 +2,11 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches-ignore: [main, merge-train]
   pull_request:
     branches: [main]
   workflow_call: {}
+  workflow_dispatch: {}
 
 # The required gate is a structural syntax check (balanced
 # SUB/FUNCTION/TYPE/SELECT/DO/FOR/WHILE/block-IF) - the PowerBASIC 3.5 compiler

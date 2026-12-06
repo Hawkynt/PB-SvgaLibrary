@@ -19,6 +19,8 @@
 
 > High-performance Power BASIC 3.5 library for VESA graphics with micro-optimized assembly routines
 
+![PB-SvgaLibrary](docs/hero.svg)
+
 This library provides a comprehensive set of functions and subroutines for working with SVGA graphics in Power BASIC 3.5. It features heavily optimized assembly code for pixel operations, drawing primitives, and image manipulation across VGA, Mode-X, and VESA modes.
 
 ## 🧭 Vision
